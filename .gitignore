@@ -1,0 +1,22 @@
+# Build folders
+Debug/
+Release/
+
+# Object files
+*.o
+*.elf
+*.map
+*.bin
+*.hex
+
+# IDE settings and cache
+.settings/
+*.launch
+*.log
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# CubeMXC generated files that are rebuildable
+*.ioc.bak
